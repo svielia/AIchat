@@ -46,7 +46,8 @@
 
 License
 
-本项目基于 MIT License 开源协议。
-详情请参见项目根目录下的 LICENSE 文件。
+License This project is licensed under the MIT License.
+
+© 2025 svielia. All rights reserved.
 
   
