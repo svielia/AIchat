@@ -10,18 +10,18 @@ from langchain_community.vectorstores import FAISS
 from langchain_huggingface import HuggingFaceEmbeddings
 
 load_dotenv()
-os.environ['HF_HOME'] = 'D:/my_models_cache'
+os.environ['HF_HOME'] = 'D:/my_models_cache'#保存的位置
 
-SILICONFLOW_API_KEY = os.getenv("SILICONFLOW_API_KEY", "sk-ccaraucyedoyaorjialgdofesbxzxkbqztnnriljfqrtqcdu")
-DOCUMENTS_FOLDER = r"D:\系统默认\桌面\数据"
+SILICONFLOW_API_KEY = os.getenv("SILICONFLOW_API_KEY", "//你的API密钥")
+DOCUMENTS_FOLDER = r"需要提交的文档位置"
 EMBEDDING_MODEL_NAME = "BAAI/bge-small-zh-v1.5"
 CHUNK_SIZE = 200
 CHUNK_OVERLAP = 50
-FAISS_DB_PATH = "./faiss_index_bge_m3"
-METADATA_FILE_NAME = "documents_metadata.json"
-RERANKER_MODEL = "BAAI/bge-reranker-v2-m3"
-SILICONFLOW_CHAT_URL = "https://api.siliconflow.cn/v1/chat/completions"
-SILICONFLOW_RERANK_URL = "https://api.siliconflow.cn/v1/rerank"
+FAISS_DB_PATH = ""#向量库的位置
+METADATA_FILE_NAME = ""
+RERANKER_MODEL = ""
+SILICONFLOW_CHAT_URL = ""
+SILICONFLOW_RERANK_URL = ""#*api的基础配置
 
 device = "cuda" if torch.cuda.is_available() else "cpu"
 print(f"[INFO] Using device: {device}")
